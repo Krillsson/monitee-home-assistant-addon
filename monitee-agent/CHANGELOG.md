@@ -3,6 +3,13 @@
 The first three numbers are the version of the agent this wraps. A fourth is a change to the
 add-on itself.
 
+## 0.51.1.1
+
+- Update to agent 0.51.1, which includes security fixes. See the
+  [release notes](https://github.com/Krillsson/monitee-agent/releases/tag/0.51.1)
+- Stop writing configuration keys the agent no longer reads, which it now warns about on every
+  start
+
 ## 0.48.0.1
 
 - Update to agent 0.48.0, which runs the native build and falls back to Java on hosts it
