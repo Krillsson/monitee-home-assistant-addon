@@ -180,17 +180,12 @@ user:
   username: $(yaml_string "$(option username monitee)")
   password: $(yaml_string "$(option password)")
 metricsConfig:
-  monitor:
-    interval: 45
-    unit: SECONDS
   history:
     interval: 30
     unit: MINUTES
     purging:
       olderThan: 14
       unit: DAYS
-      purgeEvery: 1
-      purgeEveryUnit: DAYS
 processes:
   enabled: true
 windows: {}
