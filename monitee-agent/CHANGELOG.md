@@ -3,6 +3,13 @@
 The first three numbers are the version of the agent this wraps. A fourth is a change to the
 add-on itself.
 
+## 0.52.0.1
+
+- Update to agent 0.52.0. See the
+  [release notes](https://github.com/Krillsson/monitee-agent/releases/tag/0.52.0)
+- Run on the same Ubuntu 24.04 base image as the agent, so it can read the journal on Home
+  Assistant OS
+
 ## 0.51.1.1
 
 - Update to agent 0.51.1, which includes security fixes. See the

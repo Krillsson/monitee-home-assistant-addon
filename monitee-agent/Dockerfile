@@ -1,5 +1,5 @@
 ARG BUILD_FROM
-ARG RUNTIME_FROM=krillsson/openjdk21-ubuntu-systemd:latest
+ARG RUNTIME_FROM=krillsson/openjdk21-ubuntu-systemd:97c3548c920f
 
 FROM ${BUILD_FROM} AS agent
 
